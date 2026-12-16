@@ -1,0 +1,1158 @@
+<!DOCTYPE html>
+<html lang="en" data-wide>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>ASEUL — Official</title>
+  <meta name="description" content="Aseul (아슬) — Seoul-based electronic producer and singer-songwriter (fka Yukari). 2021 Korean Music Awards winner. Discography, listening links, and K-drama OST songwriting credits." />
+  <meta name="author" content="Aseul" />
+  <meta name="theme-color" content="#09090b" />
+  <link rel="canonical" href="https://aseulmusic-eng.github.io/" />
+
+  <!-- Open Graph / social share -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ASEUL" />
+  <meta property="og:title" content="ASEUL — Official" />
+  <meta property="og:description" content="Seoul-based electronic producer and singer-songwriter (fka Yukari). Self-written, produced, and mixed. 2021 Korean Music Awards winner." />
+  <meta property="og:url" content="https://aseulmusic-eng.github.io/" />
+  <meta property="og:image" content="https://aseulmusic-eng.github.io/og.jpg" />
+  <meta property="og:image:secure_url" content="https://aseulmusic-eng.github.io/og.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="ASEUL — official site" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ASEUL — Official" />
+  <meta name="twitter:description" content="Seoul-based electronic producer and singer-songwriter (fka Yukari). 2021 Korean Music Awards winner." />
+  <meta name="twitter:image" content="https://aseulmusic-eng.github.io/og.jpg" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%2309090b'/%3E%3Ctext x='50' y='70' font-family='Georgia,serif' font-size='56' font-weight='700' fill='%23f4f4f5' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E" />
+
+  <!-- Web fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=JetBrains+Mono:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <style>
+    :root {
+      --bg: #09090b;
+      --bg-elev: #121216;
+      --bg-card: rgba(255, 255, 255, 0.03);
+      --border: rgba(255, 255, 255, 0.11);
+      --border-strong: rgba(255, 255, 255, 0.24);
+      --text: #f4f4f5;
+      --text-muted: #9a9aa3;
+      --accent: #1db954;
+      --highlight: #c4b5fd;
+      --shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+      --radius: 14px;
+      --font-display: 'Bodoni Moda', 'Hahmlet', Georgia, serif;
+      --font-sans: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f5f2;
+        --bg-elev: #ffffff;
+        --bg-card: rgba(17, 17, 19, 0.025);
+        --border: rgba(17, 17, 19, 0.1);
+        --border-strong: rgba(17, 17, 19, 0.22);
+        --text: #111113;
+        --text-muted: #5c5c66;
+        --accent: #169c46;
+        --highlight: #6d28d9;
+        --shadow: 0 20px 44px rgba(17, 17, 19, 0.08);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      overflow-x: hidden;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-sans);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 20px 18px calc(52px + env(safe-area-inset-bottom));
+    }
+
+    /* Header */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 32px;
+    }
+    .brand {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+    }
+    .nav-meta {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    /* Hero */
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: center;
+      margin-bottom: 48px;
+    }
+    @media (min-width: 760px) {
+      .hero {
+        grid-template-columns: 1.25fr 0.95fr;
+        gap: 44px;
+      }
+    }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(3.4rem, 12vw, 5.6rem);
+      line-height: 0.92;
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
+    }
+    .hero-sub {
+      font-size: 0.98rem;
+      color: var(--text-muted);
+      max-width: 460px;
+      margin-bottom: 22px;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 11px 17px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+      background: transparent;
+      cursor: pointer;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .btn:active {
+      transform: scale(0.97);
+    }
+    .btn-spotify {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: transparent;
+    }
+    .btn-sm {
+      padding: 7px 13px;
+      font-size: 0.78rem;
+    }
+
+    /* Showcase */
+    .showcase {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+    .cover-frame {
+      position: relative;
+      width: min(310px, 80vw);
+      aspect-ratio: 1 / 1;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border-strong);
+      box-shadow: var(--shadow);
+      background: var(--bg-elev);
+    }
+    .cover-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .cover-caption {
+      position: absolute;
+      left: 10px;
+      right: 10px;
+      bottom: 10px;
+      padding: 8px 12px;
+      border-radius: 10px;
+      background: rgba(9, 9, 11, 0.78);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      color: #ffffff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.76rem;
+    }
+    .cover-caption span {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      opacity: 0.75;
+    }
+    .cover-dots {
+      display: flex;
+      gap: 8px;
+    }
+    .cover-dot {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1.5px solid transparent;
+      opacity: 0.5;
+      cursor: pointer;
+      padding: 0;
+      background: none;
+    }
+    .cover-dot img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .cover-dot.active {
+      opacity: 1;
+      border-color: var(--text);
+    }
+
+    /* Section */
+    .section {
+      margin-bottom: 44px;
+    }
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+    .section-title {
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+      letter-spacing: 0.01em;
+    }
+    .section-note {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    /* Awards & Credits */
+    .awards-list {
+      display: flex;
+      flex-direction: column;
+    }
+    .award-row {
+      display: grid;
+      grid-template-columns: 56px 1fr;
+      gap: 14px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+      align-items: baseline;
+    }
+    .award-year {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--text-muted);
+    }
+    .award-main {
+      font-size: 0.9rem;
+    }
+    .award-badge {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 2px 7px;
+      border-radius: 4px;
+      margin-right: 6px;
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+    }
+    .award-badge.win {
+      background: var(--text);
+      color: var(--bg);
+      border-color: transparent;
+    }
+    .award-sub {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* Tracks */
+    .track-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .track-card {
+      padding: 13px 14px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .track-card.playing {
+      border-color: var(--border-strong);
+    }
+    .track-top {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .track-thumb {
+      width: 48px;
+      height: 48px;
+      border-radius: 8px;
+      object-fit: cover;
+      flex-shrink: 0;
+      border: 1px solid var(--border);
+    }
+    .track-info {
+      flex: 1;
+      min-width: 0;
+    }
+    .track-name {
+      font-weight: 600;
+      font-size: 0.94rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .track-meta {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--text-muted);
+    }
+    .play-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid var(--border-strong);
+      background: transparent;
+      color: var(--text);
+      font-size: 0.85rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .track-card.playing .play-btn {
+      background: var(--text);
+      color: var(--bg);
+      border-color: transparent;
+    }
+    .track-bottom {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border);
+      font-size: 0.72rem;
+      color: var(--text-muted);
+    }
+    .track-bottom audio {
+      width: 100%;
+      height: 32px;
+    }
+    .track-links {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .track-links a {
+      color: var(--text);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* Spotify embed */
+    .embed-block {
+      padding: 12px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      margin-bottom: 14px;
+    }
+    .embed-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      margin: 0 2px 10px;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      flex-wrap: wrap;
+    }
+    .embed-head strong {
+      color: var(--text);
+      font-weight: 500;
+    }
+    .embed-block iframe {
+      display: block;
+      border: 0;
+    }
+
+    /* Discography */
+    .filter-row {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+    .chip {
+      padding: 6px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text-muted);
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      cursor: pointer;
+    }
+    .chip.active {
+      background: var(--text);
+      color: var(--bg);
+      border-color: transparent;
+    }
+    .disco-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    @media (min-width: 680px) {
+      .disco-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    .album-card {
+      padding: 14px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .album-head {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      cursor: pointer;
+    }
+    .album-cover {
+      width: 58px;
+      height: 58px;
+      border-radius: 8px;
+      object-fit: cover;
+      flex-shrink: 0;
+      border: 1px solid var(--border);
+      background: var(--bg-elev);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+    .album-info {
+      flex: 1;
+      min-width: 0;
+    }
+    .album-year {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      color: var(--text-muted);
+    }
+    .album-title {
+      font-size: 0.96rem;
+      font-weight: 600;
+    }
+    .album-sub {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+    }
+    .album-tracks {
+      display: none;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+    .album-card.open .album-tracks {
+      display: block;
+    }
+    .album-tracks ol {
+      padding-left: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .album-note {
+      margin-top: 8px;
+      font-size: 0.74rem;
+      color: var(--text-muted);
+    }
+
+    /* Footer */
+    .footer {
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    @media (min-width: 640px) {
+      .footer {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+    .contact-label {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+    .contact-email {
+      font-family: var(--font-mono);
+      font-size: 0.9rem;
+      margin-top: 3px;
+      user-select: text;
+      -webkit-user-select: text;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="brand">ASEUL</div>
+      <div class="nav-meta">Seoul · Electronic / Synth-Pop</div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div>
+        <div class="eyebrow">Musician · Producer · Songwriter</div>
+        <h1 class="hero-title">Aseul</h1>
+        <p class="hero-sub">
+          Seoul-based electronic producer and singer-songwriter (fka Yukari). Self-written, produced, and mixed.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-spotify" href="https://open.spotify.com/artist/7K1yj70w0ldP7bMDqiiHMo">
+            ● Spotify
+          </a>
+          <a class="btn" href="https://music.apple.com/us/artist/aseul/1111081581">
+            Apple Music
+          </a>
+          <a class="btn" href="https://aseulmusic.bandcamp.com/">
+            Bandcamp
+          </a>
+          <a class="btn" href="https://www.youtube.com/@Aseulmusic">
+            YouTube
+          </a>
+          <a class="btn" href="https://www.instagram.com/aseulmusic/">
+            Instagram
+          </a>
+        </div>
+      </div>
+
+      <div class="showcase">
+        <div class="cover-frame">
+          <img id="heroCover" src="covers/slow-dance.jpg" alt="Aseul — Slow Dance" />
+          <div class="cover-caption">
+            <strong id="heroAlbumTitle">Slow Dance (EP)</strong>
+            <span id="heroAlbumYear">2020</span>
+          </div>
+        </div>
+        <div class="cover-dots" aria-label="Select release cover">
+          <button class="cover-dot active" type="button" data-cover="covers/slow-dance.jpg" data-title="Slow Dance (EP)" data-year="2020">
+            <img src="covers/slow-dance.jpg" alt="Slow Dance" />
+          </button>
+          <button class="cover-dot" type="button" data-cover="covers/asobi.jpg" data-title="ASOBI (EP)" data-year="2018">
+            <img src="covers/asobi.jpg" alt="ASOBI" />
+          </button>
+          <button class="cover-dot" type="button" data-cover="covers/always-with-you.jpg" data-title="Always with You" data-year="2018">
+            <img src="covers/always-with-you.jpg" alt="Always with You" />
+          </button>
+          <button class="cover-dot" type="button" data-cover="covers/new-pop.jpg" data-title="New Pop" data-year="2016">
+            <img src="covers/new-pop.jpg" alt="New Pop" />
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Awards & Press -->
+    <section class="section">
+      <div class="section-head">
+        <h2 class="section-title">Awards &amp; Credits</h2>
+        <span class="section-note">Selected History</span>
+      </div>
+      <div class="awards-list">
+        <div class="award-row">
+          <div class="award-year">2021</div>
+          <div class="award-main">
+            <span class="award-badge win">Winner</span>
+            <strong>Korean Music Awards</strong> — Best Dance &amp; Electronic Song
+            <span class="award-sub">"Bye Bye Summer" (from EP <em>Slow Dance</em>)</span>
+          </div>
+        </div>
+        <div class="award-row">
+          <div class="award-year">2019</div>
+          <div class="award-main">
+            <span class="award-badge">Nominee</span>
+            <strong>Korean Music Awards</strong> — Best Dance &amp; Electronic Song
+            <span class="award-sub">"Seoul Girl" (from EP <em>ASOBI</em>)</span>
+          </div>
+        </div>
+        <div class="award-row">
+          <div class="award-year">2017</div>
+          <div class="award-main">
+            <span class="award-badge">Nominee</span>
+            <strong>Korean Music Awards</strong> — Best Dance &amp; Electronic Album
+            <span class="award-sub"><em>New Pop</em> (First full-length album as Aseul)</span>
+          </div>
+        </div>
+        <div class="award-row">
+          <div class="award-year">2012–</div>
+          <div class="award-main">
+            <strong>Global Press &amp; Sync</strong>
+            <span class="award-sub">Bandcamp Daily Feature · MTV Iggy Artist of the Week · The Silent Ballet Album of the Year (<em>Echo</em>) · Sony Music Publishing Korea Songwriter</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tracks -->
+    <section class="section">
+      <div class="section-head">
+        <h2 class="section-title">Listen</h2>
+        <span class="section-note">30s Preview · Full on Spotify</span>
+      </div>
+      <div class="embed-block">
+        <div class="embed-head">
+          <strong>Spotify Player</strong>
+          <span>Full tracks · play in page</span>
+        </div>
+        <iframe style="border-radius:12px" src="https://open.spotify.com/embed/artist/7K1yj70w0ldP7bMDqiiHMo?utm_source=generator&theme=0" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Aseul on Spotify"></iframe>
+      </div>
+      <div class="track-list">
+        <div class="track-card" data-track>
+          <div class="track-top">
+            <img class="track-thumb" src="covers/always-with-you.jpg" alt="Always with You" />
+            <div class="track-info">
+              <div class="track-name">Always with You</div>
+              <div class="track-meta">2018 · ASOBI / Single · 1.6M+ Spotify streams</div>
+            </div>
+            <button class="play-btn" type="button" aria-label="Play">▶</button>
+          </div>
+          <div class="track-bottom">
+            <audio controls preload="none" src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a0/24/81/a0248126-666a-bff1-0278-494db8985684/mzaf_16160672931283742490.plus.aac.p.m4a"></audio>
+            <div class="track-links">
+              <small>Preview provided courtesy of iTunes</small>
+              <a href="https://music.apple.com/us/album/always-with-you/1355570338?i=1355570366&uo=4">Listen on Apple Music ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="track-card" data-track>
+          <div class="track-top">
+            <img class="track-thumb" src="covers/asobi.jpg" alt="Sandcastles" />
+            <div class="track-info">
+              <div class="track-name">Sandcastles (모래성)</div>
+              <div class="track-meta">2018 · ASOBI · 600K+ Spotify streams</div>
+            </div>
+            <button class="play-btn" type="button" aria-label="Play">▶</button>
+          </div>
+          <div class="track-bottom">
+            <audio controls preload="none" src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a7/78/c3/a778c398-5a61-2a00-cf50-3972b5d6e251/mzaf_7041651246885494730.plus.aac.p.m4a"></audio>
+            <div class="track-links">
+              <small>Preview provided courtesy of iTunes</small>
+              <a href="https://music.apple.com/us/album/sandcastles/1380035491?i=1380035492&uo=4">Listen on Apple Music ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="track-card" data-track>
+          <div class="track-top">
+            <img class="track-thumb" src="covers/slow-dance.jpg" alt="Bye Bye Summer" />
+            <div class="track-info">
+              <div class="track-name">Bye Bye Summer</div>
+              <div class="track-meta">2020 · Slow Dance · KMA 2021 Winner</div>
+            </div>
+            <button class="play-btn" type="button" aria-label="Play">▶</button>
+          </div>
+          <div class="track-bottom">
+            <audio controls preload="none" src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5c/03/ce/5c03ce68-245f-2993-6d87-5d5b4332efe4/mzaf_10737477083207192949.plus.aac.p.m4a"></audio>
+            <div class="track-links">
+              <small>Preview provided courtesy of iTunes</small>
+              <a href="https://music.apple.com/us/album/bye-bye-summer/1501647287?i=1501647289&uo=4">Listen on Apple Music ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="track-card" data-track>
+          <div class="track-top">
+            <img class="track-thumb" src="covers/slow-dance.jpg" alt="Dying Practice" />
+            <div class="track-info">
+              <div class="track-name">Dying Practice (잠)</div>
+              <div class="track-meta">2020 · Slow Dance · 420K+ Spotify streams</div>
+            </div>
+            <button class="play-btn" type="button" aria-label="Play">▶</button>
+          </div>
+          <div class="track-bottom">
+            <audio controls preload="none" src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4a/49/85/4a49854a-30d3-f5ca-846d-eeef35480ef4/mzaf_2519999249751968934.plus.aac.p.m4a"></audio>
+            <div class="track-links">
+              <small>Preview provided courtesy of iTunes</small>
+              <a href="https://music.apple.com/us/album/dying-practice/1501647287?i=1501647288&uo=4">Listen on Apple Music ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="track-card" data-track>
+          <div class="track-top">
+            <img class="track-thumb" src="covers/new-pop.jpg" alt="Fisher" />
+            <div class="track-info">
+              <div class="track-name">Fisher</div>
+              <div class="track-meta">2016 · New Pop</div>
+            </div>
+            <button class="play-btn" type="button" aria-label="Play">▶</button>
+          </div>
+          <div class="track-bottom">
+            <audio controls preload="none" src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/da/15/40da15aa-8aa1-2205-a8d6-c4d2b398a69d/mzaf_11129216549426504074.plus.aac.p.m4a"></audio>
+            <div class="track-links">
+              <small>Preview provided courtesy of iTunes</small>
+              <a href="https://music.apple.com/us/album/fisher/1747820349?i=1747820601&uo=4">Listen on Apple Music ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Discography -->
+    <section class="section">
+      <div class="section-head">
+        <h2 class="section-title">Discography</h2>
+        <span class="section-note">Tap to expand tracklist</span>
+      </div>
+      <div class="filter-row">
+        <button class="chip active" type="button" data-filter="all">All (9)</button>
+        <button class="chip" type="button" data-filter="aseul">Aseul (7)</button>
+        <button class="chip" type="button" data-filter="yukari">Yukari (2)</button>
+      </div>
+      <div class="disco-grid">
+        <article class="album-card" data-era="aseul">
+          <div class="album-head">
+            <img class="album-cover" src="covers/slow-dance.jpg" alt="Slow Dance" />
+            <div class="album-info">
+              <div class="album-year">2020 · EP</div>
+              <div class="album-title">Slow Dance</div>
+              <div class="album-sub">8 Tracks · Limited Cassette (Sold Out)</div>
+            </div>
+          </div>
+          <div class="album-tracks">
+            <ol>
+              <li>Dying Practice (잠)</li>
+              <li>Bye Bye Summer</li>
+              <li>Paradise</li>
+              <li>Somewhere</li>
+              <li>2 Weeks</li>
+              <li>Joke (농담)</li>
+              <li>Sunday Morning (Feat. Universe Mongae)</li>
+              <li>Tell Me (말해봐요)</li>
+            </ol>
+            <div class="album-note">Cassette edition includes bonus track "Never Go Back".</div>
+          </div>
+        </article>
+
+        <article class="album-card" data-era="aseul">
+          <div class="album-head">
+            <div class="album-cover">FA</div>
+            <div class="album-info">
+              <div class="album-year">2019 · SINGLE</div>
+              <div class="album-title">Fade Away</div>
+              <div class="album-sub">2 Tracks</div>
+            </div>
+          </div>
+          <div class="album-tracks">
+            <ol>
+              <li>Fade Away</li>
+              <li>Fade Away (Instrumental)</li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="album-card" data-era="aseul">
+          <div class="album-head">
+            <div class="album-cover">JK</div>
+            <div class="album-info">
+              <div class="album-year">2019 · SINGLE</div>
+              <div class="album-title">Joke (농담)</div>
+              <div class="album-sub">2 Tracks</div>
+            </div>
+          </div>
+          <div class="album-tracks">
+            <ol>
+              <li>Joke (농담)</li>
+              <li>Joke (Instrumental)</li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="album-card" data-era="aseul">
+          <div class="album-head">
+            <img class="album-cover" src="covers/asobi.jpg" alt="ASOBI" />
+            <div class="album-info">
+              <div class="album-year">2018 · EP</div>
+              <div class="album-title">ASOBI</div>
+              <div class="album-sub">7 Tracks · CD (Sold Out)</div>
+            </div>
+          </div>
+          <div class="album-tracks">
+            <ol>
+              <li>Fill Me Up (구멍)</li>
+              <li>SARAM</li>
+              <li>Sandcastles (모래성)</li>
+              <li>Summer Love</li>
+              <li>Seoul Girl</li>
+              <li>Room</li>
+              <li>Always with You</li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="album-card" data-era="aseul">
+          <div class="album-head">
+            <img class="album-cover" src="covers/always-with-you.jpg" alt="Always with You" />
+            <div class="album-info">
+              <div class="album-year">2018 · SINGLE</div>
+              <div class="album-title">Always with You</div>
+              <div class="album-sub">1 Track</div>
+            </div>
+          </div>
+          <div class="album-tracks">
+            <ol>
+              <li>Always with You</li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="album-card" data-era="aseul">
+          <div class="album-head">
+            <div class="album-cover">WU</div>
+            <div class="album-info">
+              <div class="album-year">2017 · SINGLE</div>
+              <div class="album-title">Wake Up</div>
+              <div class="album-sub">1 Track</div>
+            </div>
+          </div>
+          <div class="album-tracks">
+            <ol>
+              <li>Wake Up</li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="album-card" data-era="aseul">
+          <div class="album-head">
+            <img class="album-cover" src="covers/new-pop.jpg" alt="New Pop" />
+            <div class="album-info">
+              <div class="album-year">2016 · LP</div>
+              <div class="album-title">New Pop</div>
+              <div class="album-sub">12 Tracks · CD (Sold Out)</div>
+            </div>
+          </div>
+          <div class="album-tracks">
+            <ol>
+              <li>Intro</li>
+              <li>Gong</li>
+              <li>Dazed</li>
+              <li>Nothings</li>
+              <li>Give Me Five</li>
+              <li>Weird World</li>
+              <li>Blind Waltz</li>
+              <li>Elephants Mobile</li>
+              <li>Fisher</li>
+              <li>Loveless</li>
+              <li>I Am</li>
+              <li>The Bedroom Demos</li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="album-card" data-era="yukari">
+          <div class="album-head">
+            <div class="album-cover">M</div>
+            <div class="album-info">
+              <div class="album-year">2017 · SINGLE (Yukari)</div>
+              <div class="album-title">Mum</div>
+              <div class="album-sub">1 Track</div>
+            </div>
+          </div>
+          <div class="album-tracks">
+            <ol>
+              <li>Mum</li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="album-card" data-era="yukari">
+          <div class="album-head">
+            <div class="album-cover">EC</div>
+            <div class="album-info">
+              <div class="album-year">2012 · LP (Yukari)</div>
+              <div class="album-title">Echo</div>
+              <div class="album-sub">7 Tracks · Plancha Records (JP)</div>
+            </div>
+          </div>
+          <div class="album-tracks">
+            <ol>
+              <li>Just Friends</li>
+              <li>Marginal Man</li>
+              <li>8PM</li>
+              <li>Hang On</li>
+              <li>Am I Dreaming?</li>
+              <li>Yule</li>
+              <li>8PM (Remix by Shin Hyunjin)</li>
+            </ol>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Songwriting & Lyrics -->
+    <section class="section">
+      <div class="section-head">
+        <h2 class="section-title">Songwriting &amp; Lyrics</h2>
+        <span class="section-note">Selected K-Drama OST &amp; Credits</span>
+      </div>
+      <div class="awards-list">
+        <div class="award-row">
+          <div class="award-year">2026</div>
+          <div class="award-main">
+            <strong>나란히 누워 (Lay Down Together)</strong> — off the menu
+            <span class="award-sub">Netflix <em>Can This Love Be Translated? (이 사랑 통역 되나요?)</em> OST · Lyrics</span>
+          </div>
+        </div>
+        <div class="award-row">
+          <div class="award-year">2026</div>
+          <div class="award-main">
+            <strong>봄꽃</strong> — MIYEON (미연)
+            <span class="award-sub"><em>Spring Fever (스프링 피버)</em> OST · Lyrics</span>
+          </div>
+        </div>
+        <div class="award-row">
+          <div class="award-year">2025</div>
+          <div class="award-main">
+            <strong>우리 우연히 만나 (When We Meet Again)</strong> — MIYEON (미연)
+            <span class="award-sub"><em>Head over Heels (견우와 선녀)</em> OST Pt.5 · Lyrics</span>
+          </div>
+        </div>
+        <div class="award-row">
+          <div class="award-year">2025</div>
+          <div class="award-main">
+            <strong>그때의 나에게</strong> — HA SUNG WOON (하성운)
+            <span class="award-sub"><em>Law and the City (서초동)</em> OST · Lyrics</span>
+          </div>
+        </div>
+        <div class="award-row">
+          <div class="award-year">2024</div>
+          <div class="award-main">
+            <strong>꿈결같아서</strong> — MINNIE (민니)
+            <span class="award-sub"><em>Lovely Runner (선재 업고 튀어)</em> OST · Lyrics</span>
+          </div>
+        </div>
+        <div class="award-row">
+          <div class="award-year">2024</div>
+          <div class="award-main">
+            <strong>Star</strong> — N.Flying (엔플라잉)
+            <span class="award-sub"><em>Lovely Runner (선재 업고 튀어)</em> OST Pt.2 · Lyrics</span>
+          </div>
+        </div>
+        <div class="award-row">
+          <div class="award-year">2023</div>
+          <div class="award-main">
+            <strong>안녕 (Bye)</strong> — Kei (케이)
+            <span class="award-sub">Netflix <em>A Time Called You (너의 시간 속으로)</em> OST · Lyrics</span>
+          </div>
+        </div>
+        <div class="award-row">
+          <div class="award-year">2023</div>
+          <div class="award-main">
+            <strong>Here with me</strong> — DOYOUNG (도영)
+            <span class="award-sub"><em>See You in My 19th Life (이번 생도 잘 부탁해)</em> OST Pt.6 · Lyrics</span>
+          </div>
+        </div>
+        <div class="award-row">
+          <div class="award-year">2023</div>
+          <div class="award-main">
+            <strong>오늘은 맑음</strong> — GRASS (그래쓰)
+            <span class="award-sub"><em>Crash Course in Romance (일타 스캔들)</em> OST · Lyrics</span>
+          </div>
+        </div>
+        <div class="award-row">
+          <div class="award-year">2022</div>
+          <div class="award-main">
+            <strong>가 보자</strong> — Xydo (시도)
+            <span class="award-sub"><em>Twenty-Five Twenty-One (스물다섯 스물하나)</em> OST · Lyrics</span>
+          </div>
+        </div>
+        <div class="award-row">
+          <div class="award-year">2021</div>
+          <div class="award-main">
+            <strong>Here Always</strong> — Seungmin (Stray Kids)
+            <span class="award-sub"><em>Hometown Cha-Cha-Cha (갯마을 차차차)</em> OST Pt.7 · Lyrics</span>
+          </div>
+        </div>
+        <div class="award-row">
+          <div class="award-year">2021</div>
+          <div class="award-main">
+            <strong>빛이 되어줘</strong> — Kim Jae Hwan (김재환)
+            <span class="award-sub"><em>Hometown Cha-Cha-Cha (갯마을 차차차)</em> OST · Lyrics</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div>
+        <div class="contact-label">Booking &amp; Inquiries</div>
+        <div class="contact-email">aseulmusic@gmail.com</div>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-sm" href="https://open.spotify.com/artist/7K1yj70w0ldP7bMDqiiHMo">Spotify</a>
+        <a class="btn btn-sm" href="https://www.youtube.com/@Aseulmusic">YouTube</a>
+        <a class="btn btn-sm" href="https://aseulmusic.bandcamp.com/">Bandcamp</a>
+        <a class="btn btn-sm" href="https://www.instagram.com/aseulmusic/">Instagram</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const heroCover = document.getElementById('heroCover');
+    const heroAlbumTitle = document.getElementById('heroAlbumTitle');
+    const heroAlbumYear = document.getElementById('heroAlbumYear');
+    document.querySelectorAll('.cover-dot').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.cover-dot').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        heroCover.src = btn.dataset.cover;
+        heroAlbumTitle.textContent = btn.dataset.title;
+        heroAlbumYear.textContent = btn.dataset.year;
+      });
+    });
+
+    const trackCards = document.querySelectorAll('[data-track]');
+    trackCards.forEach((card) => {
+      const audio = card.querySelector('audio');
+      const btn = card.querySelector('.play-btn');
+      btn.addEventListener('click', () => {
+        if (audio.paused) {
+          trackCards.forEach((other) => {
+            if (other !== card) {
+              other.querySelector('audio').pause();
+              other.classList.remove('playing');
+              other.querySelector('.play-btn').textContent = '▶';
+            }
+          });
+          audio.play().catch(() => {});
+        } else {
+          audio.pause();
+        }
+      });
+      audio.addEventListener('play', () => {
+        card.classList.add('playing');
+        btn.textContent = '❚❚';
+      });
+      audio.addEventListener('pause', () => {
+        card.classList.remove('playing');
+        btn.textContent = '▶';
+      });
+      audio.addEventListener('ended', () => {
+        card.classList.remove('playing');
+        btn.textContent = '▶';
+      });
+    });
+
+    const chips = document.querySelectorAll('.chip');
+    const albums = document.querySelectorAll('.album-card');
+    chips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        chips.forEach((c) => c.classList.remove('active'));
+        chip.classList.add('active');
+        const f = chip.dataset.filter;
+        albums.forEach((el) => {
+          el.style.display = (f === 'all' || el.dataset.era === f) ? 'flex' : 'none';
+        });
+      });
+    });
+
+    albums.forEach((card) => {
+      card.querySelector('.album-head').addEventListener('click', () => {
+        card.classList.toggle('open');
+      });
+    });
+  </script>
+</body>
+</html>
