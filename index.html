@@ -71,28 +71,24 @@
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
-    html { -webkit-text-size-adjust: 100%; }
+    html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
     html, body {
-      background: var(--paper);
+      background-color: var(--paper);
       color: var(--ink);
       font-family: var(--font-sans);
       line-height: 1.5;
-      overflow-x: hidden;
+      overflow-x: clip;
       -webkit-font-smoothing: antialiased;
       text-rendering: optimizeLegibility;
     }
-
-    /* Grain overlay */
-    .grain {
-      position: fixed;
-      inset: 0;
-      z-index: 90;
-      pointer-events: none;
-      opacity: 0.055;
-      mix-blend-mode: overlay;
-      background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='160' height='160' filter='url(%23n)'/></svg>");
+    /* Paper grain: a whisper of noise baked into the page background */
+    body {
+      background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='160' height='160' filter='url(%23n)' opacity='0.055'/></svg>");
       background-size: 160px 160px;
+      background-attachment: fixed;
     }
+
+    section[id] { scroll-margin-top: 84px; }
 
     a { color: inherit; text-decoration: none; }
     button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
@@ -120,9 +116,7 @@
       position: sticky;
       top: 0;
       z-index: 60;
-      background: color-mix(in srgb, var(--paper) 88%, transparent);
-      backdrop-filter: saturate(140%) blur(10px);
-      -webkit-backdrop-filter: saturate(140%) blur(10px);
+      background: color-mix(in srgb, var(--paper) 96%, transparent);
       border-bottom: 1px solid var(--hair);
     }
     .nav-in {
@@ -562,8 +556,11 @@
       letter-spacing: 0.13em;
       text-transform: uppercase;
       color: var(--ink-3);
+      border-bottom: 1px solid transparent;
+      padding-bottom: 2px;
+      transition: color 0.16s ease, border-color 0.16s ease;
     }
-    .foot-links a:hover { color: var(--ink); }
+    .foot-links a:hover { color: var(--ink); border-color: var(--hair); }
     .colophon {
       display: flex;
       justify-content: space-between;
@@ -629,8 +626,6 @@
   </style>
 </head>
 <body>
-  <div class="grain" aria-hidden="true"></div>
-
   <header class="nav">
     <div class="nav-in">
       <a class="wordmark" href="#top">ASEUL</a>
@@ -748,7 +743,7 @@
           <span class="track-num">01</span>
           <span class="track-name">Always with You</span>
           <span class="track-meta">2018 · ASOBI · 1.6M+ streams</span>
-          <a class="track-am" href="https://music.apple.com/us/album/always-with-you/1355570338?i=1355570366&uo=4" target="_blank" rel="noopener">Apple ↗</a>
+          <a class="track-am" href="https://music.apple.com/us/album/always-with-you/1355570338?i=1355570366&uo=4" target="_blank" rel="noopener">Apple Music</a>
           <div class="bar" aria-hidden="true"><span></span></div>
           <audio preload="none" src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a0/24/81/a0248126-666a-bff1-0278-494db8985684/mzaf_16160672931283742490.plus.aac.p.m4a"></audio>
         </div>
@@ -757,7 +752,7 @@
           <span class="track-num">02</span>
           <span class="track-name">Sandcastles (모래성)</span>
           <span class="track-meta">2018 · ASOBI · 600K+ streams</span>
-          <a class="track-am" href="https://music.apple.com/us/album/sandcastles/1380035491?i=1380035492&uo=4" target="_blank" rel="noopener">Apple ↗</a>
+          <a class="track-am" href="https://music.apple.com/us/album/sandcastles/1380035491?i=1380035492&uo=4" target="_blank" rel="noopener">Apple Music</a>
           <div class="bar" aria-hidden="true"><span></span></div>
           <audio preload="none" src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a7/78/c3/a778c398-5a61-2a00-cf50-3972b5d6e251/mzaf_7041651246885494730.plus.aac.p.m4a"></audio>
         </div>
@@ -766,7 +761,7 @@
           <span class="track-num">03</span>
           <span class="track-name">Bye Bye Summer</span>
           <span class="track-meta">2020 · Slow Dance · KMA 2021</span>
-          <a class="track-am" href="https://music.apple.com/us/album/bye-bye-summer/1501647287?i=1501647289&uo=4" target="_blank" rel="noopener">Apple ↗</a>
+          <a class="track-am" href="https://music.apple.com/us/album/bye-bye-summer/1501647287?i=1501647289&uo=4" target="_blank" rel="noopener">Apple Music</a>
           <div class="bar" aria-hidden="true"><span></span></div>
           <audio preload="none" src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5c/03/ce/5c03ce68-245f-2993-6d87-5d5b4332efe4/mzaf_10737477083207192949.plus.aac.p.m4a"></audio>
         </div>
@@ -775,7 +770,7 @@
           <span class="track-num">04</span>
           <span class="track-name">Dying Practice (잠)</span>
           <span class="track-meta">2020 · Slow Dance · 420K+ streams</span>
-          <a class="track-am" href="https://music.apple.com/us/album/dying-practice/1501647287?i=1501647288&uo=4" target="_blank" rel="noopener">Apple ↗</a>
+          <a class="track-am" href="https://music.apple.com/us/album/dying-practice/1501647287?i=1501647288&uo=4" target="_blank" rel="noopener">Apple Music</a>
           <div class="bar" aria-hidden="true"><span></span></div>
           <audio preload="none" src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4a/49/85/4a49854a-30d3-f5ca-846d-eeef35480ef4/mzaf_2519999249751968934.plus.aac.p.m4a"></audio>
         </div>
@@ -784,7 +779,7 @@
           <span class="track-num">05</span>
           <span class="track-name">Fisher</span>
           <span class="track-meta">2016 · New Pop</span>
-          <a class="track-am" href="https://music.apple.com/us/album/fisher/1747820349?i=1747820601&uo=4" target="_blank" rel="noopener">Apple ↗</a>
+          <a class="track-am" href="https://music.apple.com/us/album/fisher/1747820349?i=1747820601&uo=4" target="_blank" rel="noopener">Apple Music</a>
           <div class="bar" aria-hidden="true"><span></span></div>
           <audio preload="none" src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/da/15/40da15aa-8aa1-2205-a8d6-c4d2b398a69d/mzaf_11129216549426504074.plus.aac.p.m4a"></audio>
         </div>
@@ -792,7 +787,7 @@
 
       <div class="listen-foot">
         <span class="mono">30-second previews provided courtesy of iTunes</span>
-        <a class="mono txt-link" href="https://open.spotify.com/artist/7K1yj70w0ldP7bMDqiiHMo" target="_blank" rel="noopener">Open full catalogue ↗</a>
+        <a class="mono txt-link" href="https://open.spotify.com/artist/7K1yj70w0ldP7bMDqiiHMo" target="_blank" rel="noopener">Open full catalogue</a>
       </div>
     </section>
 
@@ -1106,11 +1101,11 @@
           <a class="mail" href="mailto:aseulmusic@gmail.com">aseulmusic@gmail.com</a>
         </div>
         <div class="foot-links">
-          <a href="https://open.spotify.com/artist/7K1yj70w0ldP7bMDqiiHMo" target="_blank" rel="noopener">Spotify ↗</a>
-          <a href="https://music.apple.com/us/artist/aseul/1111081581" target="_blank" rel="noopener">Apple Music ↗</a>
-          <a href="https://www.youtube.com/@Aseulmusic" target="_blank" rel="noopener">YouTube ↗</a>
-          <a href="https://aseulmusic.bandcamp.com/" target="_blank" rel="noopener">Bandcamp ↗</a>
-          <a href="https://www.instagram.com/aseulmusic/" target="_blank" rel="noopener">Instagram ↗</a>
+          <a href="https://open.spotify.com/artist/7K1yj70w0ldP7bMDqiiHMo" target="_blank" rel="noopener">Spotify</a>
+          <a href="https://music.apple.com/us/artist/aseul/1111081581" target="_blank" rel="noopener">Apple Music</a>
+          <a href="https://www.youtube.com/@Aseulmusic" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://aseulmusic.bandcamp.com/" target="_blank" rel="noopener">Bandcamp</a>
+          <a href="https://www.instagram.com/aseulmusic/" target="_blank" rel="noopener">Instagram</a>
         </div>
       </div>
       <div class="colophon">
