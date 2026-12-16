@@ -524,6 +524,40 @@
     .ost .c-work { font-family: var(--font-serif); font-size: 1rem; color: var(--ink-2); }
     .ost .c-role { width: 76px; font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-3); }
 
+    /* ── Features table ──────────────────────────────────── */
+    .feat .c-work small {
+      display: block;
+      font-family: var(--font-mono);
+      font-style: normal;
+      font-size: 0.6rem;
+      letter-spacing: 0.06em;
+      color: var(--ink-3);
+      margin-top: 2px;
+    }
+    .feat .c-role { width: 104px; }
+    .feat .c-artist { color: var(--ink); }
+    .feat .c-link { width: 104px; text-align: right; }
+    .feat .c-link a {
+      font-family: var(--font-mono);
+      font-size: 0.6rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink-3);
+      border-bottom: 1px solid var(--hair-2);
+      padding-bottom: 2px;
+      transition: color 0.16s ease, border-color 0.16s ease;
+    }
+    .feat .c-link a:hover { color: var(--ink); border-color: var(--hair); }
+    .feat-note {
+      padding: 12px 4px 0;
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      letter-spacing: 0.06em;
+      line-height: 1.7;
+      color: var(--ink-3);
+    }
+    .feat-note i { font-family: var(--font-serif); font-style: italic; letter-spacing: 0; }
+
     /* ── Contact ─────────────────────────────────────────── */
     .contact { padding: 58px 0 40px; border-top: 1px solid var(--hair); margin-top: 44px; }
     .contact-grid { display: grid; grid-template-columns: 1fr auto; gap: 30px; align-items: end; }
@@ -614,6 +648,8 @@
       .ost .c-year { margin-bottom: 4px; }
       .ost .c-song { font-size: 0.98rem; }
       .ost .c-role { margin-top: 5px; }
+      .feat .c-link { width: auto; text-align: left; margin-top: 8px; }
+      .feat .c-link a { font-size: 0.62rem; }
       .contact-grid { grid-template-columns: 1fr; align-items: start; }
       .foot-links { flex-direction: row; flex-wrap: wrap; gap: 6px 18px; align-items: center; text-align: left; margin-top: 10px; }
       .embed { margin-bottom: 20px; }
@@ -649,6 +685,7 @@
         <div class="hero-links">
           <a class="txt-link" href="#listen"><span class="dot" aria-hidden="true"></span>Listen</a>
           <a class="txt-link" href="#discography">Discography</a>
+          <a class="txt-link" href="#features">Features</a>
           <a class="txt-link" href="#writing">Songwriting</a>
         </div>
         <div class="hero-meta">
@@ -954,10 +991,92 @@
       </div>
     </section>
 
+    <!-- Features & Appearances -->
+    <section class="sec" id="features" style="margin-top: 44px;">
+      <div class="sec-head">
+        <span class="sec-idx">04</span>
+        <h2 class="sec-title">Features &amp; Appearances</h2>
+        <span class="sec-note">Guest vocals &amp; remixes</span>
+      </div>
+
+      <table class="ost feat">
+        <thead>
+          <tr>
+            <th class="c-year">Year</th>
+            <th>Song</th>
+            <th>Artist</th>
+            <th>Album</th>
+            <th class="c-role">Role</th>
+            <th class="c-link">Listen</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="c-year">2023</td>
+            <td class="c-song">Tell Me I Am Dreaming</td>
+            <td class="c-artist">Sleepmeld</td>
+            <td class="c-work">Tell Me I Am Dreaming <small>Single · 2023</small></td>
+            <td class="c-role">Collaboration</td>
+            <td class="c-link"><a href="https://open.spotify.com/track/68m47Hz2rx8LXrv4QabvNN" target="_blank" rel="noopener">Spotify</a></td>
+          </tr>
+          <tr>
+            <td class="c-year">2022</td>
+            <td class="c-song">Looking for Tomorrow</td>
+            <td class="c-artist">Vansire</td>
+            <td class="c-work">The Modern Western World <small>LP · 2022</small></td>
+            <td class="c-role">Feat. Vocal</td>
+            <td class="c-link"><a href="https://music.apple.com/us/album/looking-for-tomorrow-feat-aseul/1621432294?i=1621432491" target="_blank" rel="noopener">Apple Music</a></td>
+          </tr>
+          <tr>
+            <td class="c-year">2021</td>
+            <td class="c-song">그림자 <small>Shadow</small></td>
+            <td class="c-artist">Wings of the ISANG</td>
+            <td class="c-work">The Borderline between Hope and Despair <small>희망과 절망의 경계 · title track</small></td>
+            <td class="c-role">Feat. Vocal</td>
+            <td class="c-link"><a href="https://music.apple.com/us/album/shadow-feat-aseul/1584310565?i=1584311031" target="_blank" rel="noopener">Apple Music</a></td>
+          </tr>
+          <tr>
+            <td class="c-year">2021</td>
+            <td class="c-song">영원 <small>Eternity</small></td>
+            <td class="c-artist">Wings of the ISANG</td>
+            <td class="c-work">The Borderline between Hope and Despair <small>희망과 절망의 경계 · closing track</small></td>
+            <td class="c-role">Feat. Vocal</td>
+            <td class="c-link"><a href="https://music.apple.com/us/album/eternity-feat-aseul/1584310565?i=1584311699" target="_blank" rel="noopener">Apple Music</a></td>
+          </tr>
+          <tr>
+            <td class="c-year">2021</td>
+            <td class="c-song">vc19111 <small>Aseul Remix</small></td>
+            <td class="c-artist">KIRARA</td>
+            <td class="c-work">4-3 <small>EP · 2021</small></td>
+            <td class="c-role">Remix</td>
+            <td class="c-link"><a href="https://music.apple.com/us/album/vc19111-aseul-remix-version/1856541207?i=1856541642" target="_blank" rel="noopener">Apple Music</a></td>
+          </tr>
+          <tr>
+            <td class="c-year">2020</td>
+            <td class="c-song">Shower <small>Aseul Remix</small></td>
+            <td class="c-artist">Universe Mongae</td>
+            <td class="c-work">Shower (Remixes) <small>Single · 2020</small></td>
+            <td class="c-role">Remix</td>
+            <td class="c-link"><a href="https://music.apple.com/us/album/shower-aseul-remix/1517008504?i=1517009046" target="_blank" rel="noopener">Apple Music</a></td>
+          </tr>
+          <tr>
+            <td class="c-year">2019</td>
+            <td class="c-song">goodnight</td>
+            <td class="c-artist">pizzagirl</td>
+            <td class="c-work">first timer <small>LP · Heist or Hit · 2019</small></td>
+            <td class="c-role">Feat. Vocal</td>
+            <td class="c-link"><a href="https://music.apple.com/us/album/goodnight-feat-aseul/1472041207?i=1472041481" target="_blank" rel="noopener">Apple Music</a></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p class="feat-note">Remix rows are Aseul's remixes of other artists' songs. Her own “8PM” (<i>Echo</i>, 2012) also appears, remixed by KIRARA, on the 2017 compilation <i>KM</i>.</p>
+    </section>
+
     <!-- Songwriting & Lyrics -->
     <section class="sec" id="writing" style="margin-top: 44px;">
       <div class="sec-head">
-        <span class="sec-idx">04</span>
+        <span class="sec-idx">05</span>
         <h2 class="sec-title">Songwriting &amp; Lyrics</h2>
         <span class="sec-note">Selected K-Drama OST &amp; Credits</span>
       </div>
