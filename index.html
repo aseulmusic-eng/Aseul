@@ -114,7 +114,7 @@
       position: sticky;
       top: 0;
       z-index: 60;
-      background: color-mix(in srgb, var(--paper) 96%, transparent);
+      background: var(--paper);
       border-bottom: 1px solid var(--hair);
     }
     .nav-in {
@@ -387,7 +387,7 @@
       text-overflow: ellipsis;
     }
     .track.is-playing .track-name { font-style: normal; }
-    .track-meta { font-family: var(--font-mono); font-size: 0.64rem; letter-spacing: 0.08em; color: var(--ink-3); }
+    .track-meta { font-family: var(--font-mono); font-size: 0.64rem; letter-spacing: 0.08em; color: var(--ink-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .track-am {
       font-family: var(--font-mono);
       font-size: 0.62rem;
@@ -434,7 +434,7 @@
     .rel { border-bottom: 1px solid var(--hair-2); }
     .rel-head {
       display: grid;
-      grid-template-columns: 52px 46px minmax(0, 1fr) 168px 128px 22px;
+      grid-template-columns: 52px 46px minmax(0, 1fr) 168px 190px 22px;
       align-items: center;
       gap: 16px;
       width: 100%;
@@ -466,7 +466,7 @@
     }
     .rel-title i { font-family: var(--font-serif); font-style: italic; }
     .rel-type { font-family: var(--font-mono); font-size: 0.64rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-3); }
-    .rel-note { font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 0.08em; color: var(--ink-3); text-align: right; }
+    .rel-note { font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.07em; color: var(--ink-3); text-align: right; }
     .rel-plus { font-family: var(--font-mono); font-size: 0.9rem; color: var(--ink-3); text-align: right; }
     .rel.is-open .rel-plus { color: var(--ink); }
     .rel-body { display: none; padding: 4px 4px 22px 114px; }
@@ -576,8 +576,8 @@
 
     /* ── Responsive ──────────────────────────────────────── */
     @media (max-width: 1080px) {
-      .track { grid-template-columns: 40px 34px minmax(0, 1fr) 150px 88px; gap: 12px; }
-      .rel-head { grid-template-columns: 46px 44px minmax(0, 1fr) 132px 22px; }
+      .track { grid-template-columns: 40px 34px minmax(0, 1fr) 168px 88px; gap: 12px; }
+      .rel-head { grid-template-columns: 46px 44px minmax(0, 1fr) 140px 22px; }
       .rel-note { display: none; }
       .aw { grid-template-columns: 48px 160px 1fr auto; }
     }
