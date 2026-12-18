@@ -496,6 +496,26 @@
       letter-spacing: 0.06em;
       color: var(--ink-3);
     }
+    .rel-extra a {
+      color: var(--ink-2);
+      border-bottom: 1px solid var(--hair);
+      padding-bottom: 1px;
+      transition: color 0.16s ease, border-color 0.16s ease;
+    }
+    .rel-extra a:hover { color: var(--ink); border-color: var(--ink); }
+    .rel-body li .tag {
+      font-family: var(--font-mono);
+      font-style: normal;
+      font-size: 0.56rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink-3);
+      border: 1px solid var(--hair-2);
+      padding: 1px 5px;
+      margin-left: 6px;
+      vertical-align: 2px;
+      white-space: nowrap;
+    }
 
     /* ── OST table ───────────────────────────────────────── */
     .ost { width: 100%; border-collapse: collapse; }
@@ -828,9 +848,9 @@
       </div>
 
       <div class="filters" role="tablist" aria-label="Filter releases">
-        <button class="chip is-on" type="button" data-filter="all" role="tab" aria-selected="true">All (7)</button>
+        <button class="chip is-on" type="button" data-filter="all" role="tab" aria-selected="true">All (8)</button>
         <button class="chip" type="button" data-filter="aseul" role="tab" aria-selected="false">Aseul (6)</button>
-        <button class="chip" type="button" data-filter="yukari" role="tab" aria-selected="false">Yukari (1)</button>
+        <button class="chip" type="button" data-filter="yukari" role="tab" aria-selected="false">Yukari (2)</button>
       </div>
 
       <div class="rels">
@@ -959,11 +979,37 @@
 
         <article class="rel" data-era="yukari">
           <button class="rel-head" type="button" aria-expanded="false">
+            <span class="rel-year">2014</span>
+            <span class="rel-thumb"><img src="covers/echo.jpg" alt="Echo" /></span>
+            <span class="rel-title">Echo <i>(+ 3 Bonus Tracks)</i></span>
+            <span class="rel-type">Japan Edition · 10 tracks</span>
+            <span class="rel-note">PLANCHA [ARTPL-046] · as Yukari</span>
+            <span class="rel-plus" aria-hidden="true">+</span>
+          </button>
+          <div class="rel-body">
+            <ol>
+              <li><span>01</span>Just Friends</li>
+              <li><span>02</span>Marginal Man</li>
+              <li><span>03</span>8PM</li>
+              <li><span>04</span>Hang On</li>
+              <li><span>05</span>Am I Dreaming?</li>
+              <li><span>06</span>Yule</li>
+              <li><span>07</span>8PM (Remix by Shin Hyunjin)</li>
+              <li><span>08</span><div>1,2,3 <em class="tag">Bonus</em></div></li>
+              <li><span>09</span><div>Where Do I Go? <em class="tag">Bonus</em></div></li>
+              <li><span>10</span><div>Yule (Damirat Remix) <em class="tag">Bonus</em></div></li>
+            </ol>
+            <p class="rel-extra">Japan edition of the 2012 debut EP — three bonus tracks added, released 20 January 2014 on CD and digital by PLANCHA, Tokyo (ARTPL-046 · 2,000 yen + tax). <a href="https://www.artuniongroup.co.jp/plancha/top/releases/artpl-046/" target="_blank" rel="noopener">PLANCHA official page ↗</a></p>
+          </div>
+        </article>
+
+        <article class="rel" data-era="yukari">
+          <button class="rel-head" type="button" aria-expanded="false">
             <span class="rel-year">2012</span>
-            <span class="rel-thumb">EC</span>
+            <span class="rel-thumb"><img src="covers/echo.jpg" alt="Echo" /></span>
             <span class="rel-title">Echo</span>
-            <span class="rel-type">LP · 7 tracks</span>
-            <span class="rel-note">Plancha Records (JP) · as Yukari</span>
+            <span class="rel-type">EP · 7 tracks</span>
+            <span class="rel-note">Debut EP · as Yukari</span>
             <span class="rel-plus" aria-hidden="true">+</span>
           </button>
           <div class="rel-body">
@@ -976,6 +1022,7 @@
               <li><span>06</span>Yule</li>
               <li><span>07</span>8PM (Remix by Shin Hyunjin)</li>
             </ol>
+            <p class="rel-extra">Debut EP, self-released December 2012. <a href="https://music.apple.com/us/album/echo/605935090" target="_blank" rel="noopener">Apple Music ↗</a></p>
           </div>
         </article>
       </div>
