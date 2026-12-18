@@ -434,7 +434,7 @@
     .rel { border-bottom: 1px solid var(--hair-2); }
     .rel-head {
       display: grid;
-      grid-template-columns: 52px 46px minmax(0, 1fr) 168px 190px 22px;
+      grid-template-columns: 52px 46px minmax(0, 1fr) 190px 220px 22px;
       align-items: center;
       gap: 16px;
       width: 100%;
@@ -500,6 +500,7 @@
       color: var(--ink-2);
       border-bottom: 1px solid var(--hair);
       padding-bottom: 1px;
+      white-space: nowrap;
       transition: color 0.16s ease, border-color 0.16s ease;
     }
     .rel-extra a:hover { color: var(--ink); border-color: var(--ink); }
@@ -637,7 +638,7 @@
     /* ── Responsive ──────────────────────────────────────── */
     @media (max-width: 1080px) {
       .track { grid-template-columns: 40px 34px minmax(0, 1fr) 168px 88px; gap: 12px; }
-      .rel-head { grid-template-columns: 46px 44px minmax(0, 1fr) 140px 22px; }
+      .rel-head { grid-template-columns: 46px 44px minmax(0, 1fr) 190px 22px; }
       .rel-note { display: none; }
       .aw { grid-template-columns: 48px 160px 1fr auto; }
     }
